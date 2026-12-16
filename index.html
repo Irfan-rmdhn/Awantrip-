@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Awan Trip</title>
     <link rel="stylesheet" href="output.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -14,9 +15,9 @@
 
         <!-- HERO -->
 
-        <section class="min-h-screen  bg-[url('./asset/background-gn.png')]
-        bg-cover bg-center">
-            <div id="overlay" class=" absolute inset-0 bg-black/40">
+        <section id="background-anu" style="height: 80vh;"
+            class="relative isolate  bg-[url('./asset/background-gn.png')] bg-cover bg-center">
+            <div id="overlay" class="absolute inset-0 bg-black/40">
                 <div class="relative z-10">
                     <nav id="navbar"
                         class="absolute top-0 z-50 flex h-[75px] w-full items-center transition-all duration-300">
@@ -29,13 +30,14 @@
                     after:bg-white after:skew-x-[-35deg]
                     after:rounded-br-[25px]">
 
-                            <li>ABOUT</li>
-                            <li>CONTACT</li>
-                            <li>INFORMATION</li>
+                            <li>Order</li>
+                            <li>Manage</li>
+                            <li>Bantuan</li>
+                            <li>All</li>
 
                         </ul>
 
-                        <h3 id="logo" class="absolute left-[42%] -translate-x-1/2 text-2xl font-bold text-white">
+                        <h3 id="logo" class="absolute left-[42%]  -translate-x-1/2 text-2xl font-bold text-white">
                             AwanTrip
                         </h3>
 
@@ -47,81 +49,531 @@
                     </nav>
 
                     <!-- HERO CONTENT -->
-                    <!-- HERO CONTENT -->
-                    <main class="max-w-7xl mx-auto px-8 pt-32 pb-12">
-
-                        <!-- SEARCH -->
-                        <form class="w-full max-w-2xl mx-auto mb-12">
-                            <input type="search" placeholder="Search Destination" class="w-full p-3 rounded-lg bg-white/50
-                   border border-white text-white
-                   placeholder:text-white outline-none">
-                        </form>
-
-                        <!-- HERO SPLIT -->
-                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-
-                            <!-- LEFT CONTENT -->
-                            <section id="hero" class="flex flex-col gap-6 text-white">
-
-                                <p class="text-4xl font-extrabold">
-                                    Jelajahi Dunia, Temukan Perjalanan Baru Mu
-                                </p>
-
-                                <p class="text-lg text-gray-100">
-                                    Discover breathtaking destinations and
-                                    create unforgettable memories with AwanTrip.
-                                </p>
-
-                            </section>
-
-
-                            <!-- RIGHT IMAGE GRID -->
-                            <section id="card" class="grid grid-cols-3 grid-rows-3 gap-3 h-[420px]">
-
-                                <img  src="asset/bg-2.png"  class="row-span-2 w-full h-full object-cover rounded-xl">
-
-                                <img src="asset/bg-3.png"  class="w-full h-full object-cover rounded-xl">
-
-                                <img src="asset/bg-4.png"  class="w-full h-full object-cover rounded-xl">
-
-                                <img src="asset/bg-5.png"  class="w-full h-full object-cover rounded-xl">
-
-                                <img src="asset/bg-6.png"  class="w-full h-full object-cover rounded-xl">
-
-                                <img src="asset/bg-7.png"  class="w-full h-full object-cover rounded-xl">
-
-                                <img src="asset/bg-8.png"  class="col-span-2 w-full h-full object-cover rounded-xl">
-
-                            </section>
-
+                    <main class="flex flex-col items-center pt-30">
+                        <div class="w-[50%]">
+                            <input placeholder="Search..."
+                                class="input w-[100%] shadow-lg bg-white focus:border-2 border-gray-300 px-5 py-3 rounded-xl w-56 transition-all focus:border-blue-500 focus:w-[100%] outline-none"
+                                name="search" type="search" />
                         </div>
 
+                        <h1 class="text-center text-white text-4xl p-0 m-0 font-sans font-bold">Lets See The World</h1>
+                        <div class="div-tengah justify-center">
+                            <section id="card">
+                                <img src="asset/bg-2.png" alt="">
+                                <img src="asset/bg-3.png" alt="">
+                                <img src="asset/bg-4.png" alt="">
+                                <img src="asset/bg-5.png" alt="">
+                                <img src="asset/bg-6.png" alt="">
+                                <img src="asset/bg-7.png" alt="">
+                                <img src="asset/bg-9.png" alt="">
+                                <img src="asset/bg-8.png" alt="">
+                                <img src="asset/bg-10.png" alt="">
+                                <img src="asset/bg-11.png" alt="">
+                                <img src="asset/bg-12.png" alt="">
+                                <img src="asset/bg-13.png" alt="">
+                            </section>
+                        </div>
                     </main>
                 </div>
             </div>
         </section>
+        <section class="flex justify-center items-center p-1">
+            <div class="w-[100%] h-[300px]  overflow-hidden shadow-[0_10px_20px_#dbdbdb] font-sans">
+                <!-- Palette -->
+                <div class="flex w-full h-[86%]">
+                    <div
+                        class="flex-1 flex items-center justify-center bg-[url('./asset/bg-2.png')] text-white font-semibold tracking-wider transition-[flex] duration-100 hover:flex-[2] hover:shadow-lg group">
+                        <span
+                            class="cursor-pointer opacity-0 transition-opacity duration-100 group-hover:opacity-100">Gunung
+                            Bromo </span>
+                    </div>
+                    <div
+                        class="flex-1 flex items-center justify-center bg-[url('./asset/bg-4.png')] text-white font-semibold tracking-wider transition-[flex] duration-100 hover:flex-[2] hover:shadow-lg group">
+                        <span
+                            class="cursor-pointer opacity-0 transition-opacity duration-100 group-hover:opacity-100">Gunung
+                            Bromo</span>
+                    </div>
+                    <div
+                        class="flex-1 flex items-center justify-center bg-[url('./asset/bg-14.png')] text-white font-semibold tracking-wider transition-[flex] duration-100 hover:flex-[2] hover:shadow-lg group">
+                        <span
+                            class="cursor-pointer opacity-0 transition-opacity duration-100 group-hover:opacity-100">Gunung
+                            Bromo</span>
+                    </div>
 
-        <section>
-            <h1>YAYAYYA</h1>
-            <h1>YAYAYYA</h1>
-            <h1>YAYAYYA</h1>
-            <h1>YAYAYYA</h1>
-            <h1>YAYAYYA</h1>
-            <h1>YAYAYYA</h1>
-            <h1>YAYAYYA</h1>
-            <h1>YAYAYYA</h1>
-            <h1>YAYAYYA</h1>
-            <h1>YAYAYYA</h1>
+                    <div
+                        class="flex-1 flex items-center justify-center bg-[url('./asset/bg-15.png')] text-white font-semibold tracking-wider transition-[flex] duration-100 hover:flex-[2] hover:shadow-lg group">
+                        <span
+                            class="cursor-pointer opacity-0 transition-opacity duration-100 group-hover:opacity-100">Gunung
+                            Bromo</span>
+                    </div>
+
+                    <div
+                        class="flex-1 flex items-center justify-center bg-[url('./asset/bg-16.png')] text-white font-semibold tracking-wider transition-[flex] duration-100 hover:flex-[2] hover:shadow-lg group">
+                        <span
+                            class="cursor-pointer opacity-0 transition-opacity duration-100 group-hover:opacity-100">Gunung
+                            Bromo</span>
+                    </div>
+
+                    <div
+                        class="flex-1 flex items-center justify-center bg-[url('./asset/bg-7.png')] text-white font-semibold tracking-wider transition-[flex] duration-100 hover:flex-[2] hover:shadow-lg group">
+                        <span
+                            class="cursor-pointer opacity-0 transition-opacity duration-100 group-hover:opacity-100">Gunung
+                            Bromo</span>
+                    </div>
+
+                    <div
+                        class="flex-1 flex items-center justify-center bg-[url('./asset/bg-18.png')] text-white font-semibold tracking-wider transition-[flex] duration-100 hover:flex-[2] hover:shadow-lg group">
+                        <span
+                            class="cursor-pointer opacity-0 transition-opacity duration-100 group-hover:opacity-100">Gunung
+                            Bromo</span>
+                    </div>
+
+                </div>
+
+                <!-- Stats -->
+                <div class="flex items-center justify-between w-full h-[14%] px-6 bg-white text-[#bebebe] box-border">
+
+                    <span>TOP PLACES</span>
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18"
+                        class="fill-current scale-125">
+
+                        <path
+                            d="M4 7.5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5S5.5 9.83 5.5 9 4.83 7.5 4 7.5zm10 0c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5-.67-1.5-1.5-1.5zm-5 0c-.83 0-1.5.67-1.5 1.5s-.67 1.5-1.5 1.5S7.5 9.83 7.5 9 8.17 7.5 9 7.5z" />
+                    </svg>
+
+                </div>
+            </div>
         </section>
-        <!-- SECTION LAIN -->
+
+        <!-- ============ DESTINASI POPULER ============ -->
+        <div class="px-5 pt-16 text-center font-sans">
+            <p class="text-sm font-semibold uppercase tracking-widest text-blue-500">Pilihan favorit</p>
+            <h2 class="mt-2 text-3xl font-bold text-gray-800">Destinasi Populer</h2>
+            <p class="mx-auto mt-2 max-w-xl text-gray-500">Geser ke samping buat lihat destinasi yang lagi paling
+                banyak dipesan minggu ini.</p>
+        </div>
+        <section class="pt-[10%] grid grid-flow-col auto-cols-[320px] gap-6
+                overflow-x-auto overflow-y-hidden
+                px-5 pt-10 pb-6">
+            <div class="relative flex w-80 flex-col rounded-xl bg-white bg-clip-border text-gray-700 shadow-md">
+                <div
+                    class="relative mx-4 -mt-6 h-40 overflow-hidden rounded-xl  bg-blue-gray-500 bg-clip-border text-white shadow-lg shadow-blue-gray-500/40 bg-[url('./asset/bg-2.png')] bg-cover bg-center">
+                </div>
+                <div class="p-6">
+                    <h5
+                        class="mb-2 block font-sans text-xl font-semibold leading-snug tracking-normal text-blue-gray-900 antialiased">
+                        Gunung Bromo
+                    </h5>
+                    <p class="block font-sans text-base font-light leading-relaxed text-inherit antialiased">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc felis ligula.
+                    </p>
+                </div>
+                <div class="p-6 pt-0">
+                    <button data-ripple-light="true" type="button"
+                        class="select-none rounded-lg bg-blue-500 py-3 px-6 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-md shadow-blue-500/20 transition-all hover:shadow-lg hover:shadow-blue-500/40 focus:opacity-[0.85] focus:shadow-none active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none">
+                        Read More
+                    </button>
+                </div>
+            </div>
+            <div class="relative flex w-80 flex-col rounded-xl bg-white bg-clip-border text-gray-700 shadow-md">
+                <div
+                    class="relative mx-4 -mt-6 h-40 overflow-hidden rounded-xl  bg-blue-gray-500 bg-clip-border text-white shadow-lg shadow-blue-gray-500/40 bg-[url('./asset/bg-3.png')] bg-cover bg-center">
+                </div>
+                <div class="p-6">
+                    <h5
+                        class="mb-2 block font-sans text-xl font-semibold leading-snug tracking-normal text-blue-gray-900 antialiased">
+                        Gunung Bromo
+                    </h5>
+                    <p class="block font-sans text-base font-light leading-relaxed text-inherit antialiased">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc felis ligula.
+                    </p>
+                </div>
+                <div class="p-6 pt-0">
+                    <button data-ripple-light="true" type="button"
+                        class="select-none rounded-lg bg-blue-500 py-3 px-6 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-md shadow-blue-500/20 transition-all hover:shadow-lg hover:shadow-blue-500/40 focus:opacity-[0.85] focus:shadow-none active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none">
+                        Read More
+                    </button>
+                </div>
+            </div>
+            <div class="relative flex w-80 flex-col rounded-xl bg-white bg-clip-border text-gray-700 shadow-md">
+                <div
+                    class="relative mx-4 -mt-6 h-40 overflow-hidden rounded-xl  bg-blue-gray-500 bg-clip-border text-white shadow-lg shadow-blue-gray-500/40 bg-[url('./asset/bg-14.png')] bg-cover bg-center">
+                </div>
+                <div class="p-6">
+                    <h5
+                        class="mb-2 block font-sans text-xl font-semibold leading-snug tracking-normal text-blue-gray-900 antialiased">
+                        Gunung Bromo
+                    </h5>
+                    <p class="block font-sans text-base font-light leading-relaxed text-inherit antialiased">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc felis ligula.
+                    </p>
+                </div>
+                <div class="p-6 pt-0">
+                    <button data-ripple-light="true" type="button"
+                        class="select-none rounded-lg bg-blue-500 py-3 px-6 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-md shadow-blue-500/20 transition-all hover:shadow-lg hover:shadow-blue-500/40 focus:opacity-[0.85] focus:shadow-none active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none">
+                        Read More
+                    </button>
+                </div>
+            </div>
+            <div class="relative flex w-80 flex-col rounded-xl bg-white bg-clip-border text-gray-700 shadow-md">
+                <div
+                    class="relative mx-4 -mt-6 h-40 overflow-hidden rounded-xl  bg-blue-gray-500 bg-clip-border text-white shadow-lg shadow-blue-gray-500/40 bg-[url('./asset/bg-18.png')] bg-cover bg-center">
+                </div>
+                <div class="p-6">
+                    <h5
+                        class="mb-2 block font-sans text-xl font-semibold leading-snug tracking-normal text-blue-gray-900 antialiased">
+                        Gunung Bromo
+                    </h5>
+                    <p class="block font-sans text-base font-light leading-relaxed text-inherit antialiased">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc felis ligula.
+                    </p>
+                </div>
+                <div class="p-6 pt-0">
+                    <button data-ripple-light="true" type="button"
+                        class="select-none rounded-lg bg-blue-500 py-3 px-6 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-md shadow-blue-500/20 transition-all hover:shadow-lg hover:shadow-blue-500/40 focus:opacity-[0.85] focus:shadow-none active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none">
+                        Read More
+                    </button>
+                </div>
+            </div>
+            <div class="relative flex w-80 flex-col rounded-xl bg-white bg-clip-border text-gray-700 shadow-md">
+                <div
+                    class="relative mx-4 -mt-6 h-40 overflow-hidden rounded-xl  bg-blue-gray-500 bg-clip-border text-white shadow-lg shadow-blue-gray-500/40 bg-[url('./asset/bg-15.png')] bg-cover bg-center">
+                </div>
+                <div class="p-6">
+                    <h5
+                        class="mb-2 block font-sans text-xl font-semibold leading-snug tracking-normal text-blue-gray-900 antialiased">
+                        Gunung Bromo
+                    </h5>
+                    <p class="block font-sans text-base font-light leading-relaxed text-inherit antialiased">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc felis ligula.
+                    </p>
+                </div>
+                <div class="p-6 pt-0">
+                    <button data-ripple-light="true" type="button"
+                        class="select-none rounded-lg bg-blue-500 py-3 px-6 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-md shadow-blue-500/20 transition-all hover:shadow-lg hover:shadow-blue-500/40 focus:opacity-[0.85] focus:shadow-none active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none">
+                        Read More
+                    </button>
+                </div>
+            </div>
+            <div class="relative flex w-80 flex-col rounded-xl bg-white bg-clip-border text-gray-700 shadow-md">
+                <div
+                    class="relative mx-4 -mt-6 h-40 overflow-hidden rounded-xl  bg-blue-gray-500 bg-clip-border text-white shadow-lg shadow-blue-gray-500/40 bg-[url('./asset/bg-16.png')] bg-cover bg-center">
+                </div>
+                <div class="p-6">
+                    <h5
+                        class="mb-2 block font-sans text-xl font-semibold leading-snug tracking-normal text-blue-gray-900 antialiased">
+                        Gunung Bromo
+                    </h5>
+                    <p class="block font-sans text-base font-light leading-relaxed text-inherit antialiased">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc felis ligula.
+                    </p>
+                </div>
+                <div class="p-6 pt-0">
+                    <button data-ripple-light="true" type="button"
+                        class="select-none rounded-lg bg-blue-500 py-3 px-6 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-md shadow-blue-500/20 transition-all hover:shadow-lg hover:shadow-blue-500/40 focus:opacity-[0.85] focus:shadow-none active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none">
+                        Read More
+                    </button>
+                </div>
+            </div>
+            <div class="relative flex w-80 flex-col rounded-xl bg-white bg-clip-border text-gray-700 shadow-md">
+                <div
+                    class="relative mx-4 -mt-6 h-40 overflow-hidden rounded-xl  bg-blue-gray-500 bg-clip-border text-white shadow-lg shadow-blue-gray-500/40 bg-[url('./asset/bg-17.png')] bg-cover bg-center">
+                </div>
+                <div class="p-6">
+                    <h5
+                        class="mb-2 block font-sans text-xl font-semibold leading-snug tracking-normal text-blue-gray-900 antialiased">
+                        Gunung Bromo
+                    </h5>
+                    <p class="block font-sans text-base font-light leading-relaxed text-inherit antialiased">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc felis ligula.
+                    </p>
+                </div>
+                <div class="p-6 pt-0">
+                    <button data-ripple-light="true" type="button"
+                        class="select-none rounded-lg bg-blue-500 py-3 px-6 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-md shadow-blue-500/20 transition-all hover:shadow-lg hover:shadow-blue-500/40 focus:opacity-[0.85] focus:shadow-none active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none">
+                        Read More
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ KENAPA AWANTRIP ============ -->
+        <section class="mx-auto max-w-6xl px-5 py-20 font-sans">
+            <div class="text-center">
+                <p class="text-sm font-semibold uppercase tracking-widest text-blue-500">Kenapa kami</p>
+                <h2 class="mt-2 text-3xl font-bold text-gray-800">Kenapa Pilih AwanTrip?</h2>
+                <p class="mx-auto mt-2 max-w-xl text-gray-500">Liburan jadi simpel: tinggal pilih, pesan, dan
+                    berangkat. Sisanya kami yang urus.</p>
+            </div>
+
+            <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                <div class="rounded-xl bg-white p-6 text-center shadow-md transition hover:-translate-y-1 hover:shadow-lg">
+                    <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-blue-100 text-blue-500">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="h-7 w-7">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-4 text-lg font-semibold text-gray-800">Aman &amp; Terpercaya</h3>
+                    <p class="mt-2 text-sm text-gray-500">Mitra tour sudah terverifikasi dan pembayaran dijamin
+                        aman.</p>
+                </div>
+
+                <div class="rounded-xl bg-white p-6 text-center shadow-md transition hover:-translate-y-1 hover:shadow-lg">
+                    <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-blue-100 text-blue-500">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="h-7 w-7">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-4 text-lg font-semibold text-gray-800">Guide Lokal</h3>
+                    <p class="mt-2 text-sm text-gray-500">Dipandu warga setempat yang paham betul medan dan
+                        cerita tiap tempat.</p>
+                </div>
+
+                <div class="rounded-xl bg-white p-6 text-center shadow-md transition hover:-translate-y-1 hover:shadow-lg">
+                    <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-blue-100 text-blue-500">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="h-7 w-7">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-4 text-lg font-semibold text-gray-800">Destinasi Terkurasi</h3>
+                    <p class="mt-2 text-sm text-gray-500">Tempat yang dipilih karena pemandangannya, bukan cuma
+                        karena ramai.</p>
+                </div>
+
+                <div class="rounded-xl bg-white p-6 text-center shadow-md transition hover:-translate-y-1 hover:shadow-lg">
+                    <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-blue-100 text-blue-500">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="h-7 w-7">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                        </svg>
+                    </div>
+                    <h3 class="mt-4 text-lg font-semibold text-gray-800">Respon Cepat</h3>
+                    <p class="mt-2 text-sm text-gray-500">Tim bantuan siap jawab pertanyaan kamu sebelum dan
+                        selama perjalanan.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CARA PESAN ============ -->
+        <section class="bg-blue-50 font-sans">
+            <div class="mx-auto max-w-6xl px-5 py-20">
+                <div class="text-center">
+                    <p class="text-sm font-semibold uppercase tracking-widest text-blue-500">Gampang banget</p>
+                    <h2 class="mt-2 text-3xl font-bold text-gray-800">Cara Pesan Trip</h2>
+                </div>
+
+                <div class="mt-12 grid gap-10 md:grid-cols-3">
+                    <div class="text-center">
+                        <div
+                            class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-blue-500 text-2xl font-bold text-white shadow-lg shadow-blue-500/30">
+                            1</div>
+                        <h3 class="mt-5 text-lg font-semibold text-gray-800">Pilih Destinasi</h3>
+                        <p class="mt-2 text-sm text-gray-500">Cari tempat impian lewat kolom search atau jelajahi
+                            destinasi populer.</p>
+                    </div>
+                    <div class="text-center">
+                        <div
+                            class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-blue-500 text-2xl font-bold text-white shadow-lg shadow-blue-500/30">
+                            2</div>
+                        <h3 class="mt-5 text-lg font-semibold text-gray-800">Atur Jadwal &amp; Bayar</h3>
+                        <p class="mt-2 text-sm text-gray-500">Tentukan tanggal dan jumlah peserta, lalu selesaikan
+                            pembayaran.</p>
+                    </div>
+                    <div class="text-center">
+                        <div
+                            class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-blue-500 text-2xl font-bold text-white shadow-lg shadow-blue-500/30">
+                            3</div>
+                        <h3 class="mt-5 text-lg font-semibold text-gray-800">Berangkat!</h3>
+                        <p class="mt-2 text-sm text-gray-500">Tunjukkan e-tiket ke guide kami dan nikmati
+                            perjalananmu.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ STATISTIK ============ -->
+        <section class="relative isolate bg-[url('./asset/bg-3.png')] bg-cover bg-center font-sans">
+            <div class="absolute inset-0 bg-black/60"></div>
+            <div class="relative z-10 mx-auto grid max-w-6xl grid-cols-2 gap-8 px-5 py-16 text-center text-white md:grid-cols-4">
+                <div>
+                    <p class="text-4xl font-bold">120+</p>
+                    <p class="mt-1 text-sm uppercase tracking-wider text-white/80">Destinasi</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-bold">15rb+</p>
+                    <p class="mt-1 text-sm uppercase tracking-wider text-white/80">Traveler</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-bold">50+</p>
+                    <p class="mt-1 text-sm uppercase tracking-wider text-white/80">Guide Lokal</p>
+                </div>
+                <div>
+                    <p class="text-4xl font-bold">4.8/5</p>
+                    <p class="mt-1 text-sm uppercase tracking-wider text-white/80">Rating</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ TESTIMONI ============ -->
+        <section class="mx-auto max-w-6xl px-5 py-20 font-sans">
+            <div class="text-center">
+                <p class="text-sm font-semibold uppercase tracking-widest text-blue-500">Kata mereka</p>
+                <h2 class="mt-2 text-3xl font-bold text-gray-800">Cerita Para Traveler</h2>
+            </div>
+
+            <div class="mt-12 grid gap-6 md:grid-cols-3">
+                <div class="flex flex-col rounded-xl bg-white p-6 shadow-md">
+                    <p class="text-yellow-400">★★★★★</p>
+                    <p class="mt-3 flex-1 text-gray-600">Sunrise-nya bagus banget, guide-nya ramah dan sabar. Proses
+                        pesannya juga cepat, nggak ribet sama sekali.</p>
+                    <div class="mt-5 flex items-center gap-3">
+                        <div
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-blue-500 font-bold text-white">
+                            A</div>
+                        <div>
+                            <p class="text-sm font-semibold text-gray-800">Andi Pratama</p>
+                            <p class="text-xs text-gray-500">Jakarta</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col rounded-xl bg-white p-6 shadow-md">
+                    <p class="text-yellow-400">★★★★★</p>
+                    <p class="mt-3 flex-1 text-gray-600">Jadwalnya rapi dan harganya jelas dari awal. Cocok buat
+                        yang pertama kali naik gunung bareng teman-teman.</p>
+                    <div class="mt-5 flex items-center gap-3">
+                        <div
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-blue-500 font-bold text-white">
+                            S</div>
+                        <div>
+                            <p class="text-sm font-semibold text-gray-800">Sinta Maharani</p>
+                            <p class="text-xs text-gray-500">Bandung</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col rounded-xl bg-white p-6 shadow-md">
+                    <p class="text-yellow-400">★★★★☆</p>
+                    <p class="mt-3 flex-1 text-gray-600">Pemandangannya juara dan timnya responsif waktu aku
+                        tanya-tanya. Next trip pasti pesan lagi di sini.</p>
+                    <div class="mt-5 flex items-center gap-3">
+                        <div
+                            class="flex h-10 w-10 items-center justify-center rounded-full bg-blue-500 font-bold text-white">
+                            R</div>
+                        <div>
+                            <p class="text-sm font-semibold text-gray-800">Rizky Hidayat</p>
+                            <p class="text-xs text-gray-500">Surabaya</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CTA ============ -->
+        <section class="mx-auto max-w-6xl px-5 pb-20 font-sans">
+            <div
+                class="relative isolate overflow-hidden rounded-2xl bg-[url('./asset/bg-5.png')] bg-cover bg-center">
+                <div class="absolute inset-0 bg-black/55"></div>
+                <div class="relative z-10 px-6 py-16 text-center text-white">
+                    <h2 class="text-3xl font-bold md:text-4xl">Siap Mulai Petualanganmu?</h2>
+                    <p class="mx-auto mt-3 max-w-xl text-white/80">Daftar sekarang dan dapatkan info promo trip
+                        terbaru langsung di emailmu.</p>
+                    <form class="mx-auto mt-8 flex max-w-md flex-col gap-3 sm:flex-row">
+                        <input type="email" placeholder="Email kamu"
+                            class="w-full rounded-lg bg-white px-5 py-3 text-gray-700 outline-none focus:ring-2 focus:ring-blue-500" />
+                        <button type="button"
+                            class="rounded-lg bg-blue-500 px-6 py-3 text-sm font-bold uppercase text-white shadow-md shadow-blue-500/30 transition-all hover:bg-blue-600">
+                            Daftar
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ FAQ ============ -->
+        <section class="mx-auto max-w-3xl px-5 pb-20 font-sans">
+            <div class="text-center">
+                <p class="text-sm font-semibold uppercase tracking-widest text-blue-500">Bantuan</p>
+                <h2 class="mt-2 text-3xl font-bold text-gray-800">Pertanyaan Umum</h2>
+            </div>
+
+            <div class="mt-10 space-y-3">
+                <details class="rounded-xl bg-white p-5 shadow-md">
+                    <summary class="cursor-pointer font-semibold text-gray-800">Bagaimana cara memesan trip?</summary>
+                    <p class="mt-3 text-sm text-gray-500">Pilih destinasi, tentukan tanggal dan jumlah peserta, lalu
+                        lakukan pembayaran. E-tiket akan dikirim ke emailmu.</p>
+                </details>
+                <details class="rounded-xl bg-white p-5 shadow-md">
+                    <summary class="cursor-pointer font-semibold text-gray-800">Apakah bisa reschedule atau refund?
+                    </summary>
+                    <p class="mt-3 text-sm text-gray-500">Bisa, selama diajukan sesuai batas waktu yang tertera di
+                        halaman detail masing-masing trip.</p>
+                </details>
+                <details class="rounded-xl bg-white p-5 shadow-md">
+                    <summary class="cursor-pointer font-semibold text-gray-800">Apa saja yang sudah termasuk di
+                        harga?</summary>
+                    <p class="mt-3 text-sm text-gray-500">Biasanya sudah termasuk guide, transportasi lokal, dan
+                        tiket masuk. Rinciannya ada di halaman tiap destinasi.</p>
+                </details>
+                <details class="rounded-xl bg-white p-5 shadow-md">
+                    <summary class="cursor-pointer font-semibold text-gray-800">Bagaimana kalau cuaca buruk?</summary>
+                    <p class="mt-3 text-sm text-gray-500">Keselamatan nomor satu. Jika cuaca tidak memungkinkan,
+                        jadwal akan diubah atau dananya dikembalikan.</p>
+                </details>
+            </div>
+        </section>
 
     </div>
-    <footer class="text-center bg-blue-100">
-        <p>Create by @lorem</p>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="bg-blue-100 font-sans text-gray-700">
+        <div class="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-4">
+            <div>
+                <h3 class="text-2xl font-bold text-blue-500">AwanTrip</h3>
+                <p class="mt-3 text-sm text-gray-600">Temukan perjalanan barumu dan buat kenangan yang nggak
+                    terlupakan bareng AwanTrip.</p>
+            </div>
+            <div>
+                <h4 class="font-semibold text-gray-800">Jelajahi</h4>
+                <ul class="mt-3 space-y-2 text-sm text-gray-600">
+                    <li>Order</li>
+                    <li>Manage</li>
+                    <li>Semua Destinasi</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold text-gray-800">Bantuan</h4>
+                <ul class="mt-3 space-y-2 text-sm text-gray-600">
+                    <li>FAQ</li>
+                    <li>Syarat &amp; Ketentuan</li>
+                    <li>Kebijakan Privasi</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold text-gray-800">Kontak</h4>
+                <ul class="mt-3 space-y-2 text-sm text-gray-600">
+                    <li>halo@awantrip.test</li>
+                    <li>+62 812-0000-0000</li>
+                    <li>Senin - Minggu, 08.00 - 20.00</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-blue-200 py-4 text-center text-sm text-gray-600">
+            <p>Create by @lorem</p>
+        </div>
     </footer>
 </body>
-<main class="items-center flex flex-col pt-[5%]">
-</main>
 <script src="script.js"></script>
+<script src="../path/to/flowbite/dist/flowbite.min.js"></script>
 
 </html>
